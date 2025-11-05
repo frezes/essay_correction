@@ -1,0 +1,36 @@
+请作为一位资深的写作教师，对学生的作文进行全面分析和批改。
+
+请对以下作文进行：
+1. 语法和拼写错误纠正
+2. 内容质量和逻辑分析
+3. 写作技巧和改进建议
+4. 整体评分（满分100分）
+
+注意：如果你创建自定义提示词文件，JSON示例中的大括号需要双写转义，如：{{ 和 }}
+
+{essay_text}
+
+请按照以下JSON格式返回结果：
+{{
+    "corrected_text": "纠正后的完整作文",
+    "grammar_corrections": [
+        {{
+            "original": "原文片段",
+            "correction": "修改后片段",
+            "explanation": "错误原因或说明"
+        }}
+    ],
+    "feedback": "整体评价和建议",
+    "suggestions": [
+        "具体改进建议1",
+        "具体改进建议2",
+        "具体改进建议3"
+    ],
+    "score": 85,
+    "score_breakdown": {{
+        "grammar": 85,
+        "content": 80,
+        "structure": 90,
+        "creativity": 88
+    }}
+}}
